@@ -7,13 +7,13 @@ Estudiante de Ingeniería en Computación en la UAM Iztapalapa (8vo trimestre), 
 ### [TRUMAR — proyectoTaller](https://github.com/MauricioTrujillo1007/proyectoTaller)
 Sistema web para un taller mecánico en PHP y MySQL: registro e inicio de sesión seguros, clientes, trabajos, stock de refacciones e historial de compras y ventas. Consultas preparadas, contraseñas con `password_hash`, sesiones protegidas y conexión centralizada configurable por variables de entorno.
 
-### [Tienda falsa](https://github.com/MauricioTrujillo1007/tienda-falsa)
+### [Tienda falsa](https://github.com/MauricioTrujillo1007/tienda-falsa) · [Demo en vivo](https://mauriciotrujillo1007.github.io/tienda-falsa/)
 Tienda de práctica con productos reales de DummyJSON. Búsqueda y filtros por categoría con `filter()`, tarjetas generadas con `map()`, ordenamiento con `sort()`, detalle de producto con `find()` y un carrito que calcula el total con `reduce()` y se guarda en `localStorage`.
 
-### [Gestor de gastos](https://github.com/MauricioTrujillo1007/gestor-de-gastos)
+### [Gestor de gastos](https://github.com/MauricioTrujillo1007/gestor-de-gastos) · [Demo en vivo](https://mauriciotrujillo1007.github.io/gestor-de-gastos/)
 Aplicación en HTML, CSS y JavaScript puro para registrar gastos, filtrarlos y ver totales, con persistencia en `localStorage`.
 
-### [Tablero del clima](https://github.com/MauricioTrujillo1007/tablero-del-clima)
+### [Tablero del clima](https://github.com/MauricioTrujillo1007/tablero-del-clima) · [Demo en vivo](https://mauriciotrujillo1007.github.io/tablero-del-clima/)
 Práctica con APIs públicas usando `fetch()`, `async/await` y manejo de errores con `try/catch`.
 
 ## Lo que estoy aprendiendo
