@@ -1,0 +1,28 @@
+# Mauricio Trujillo Martinez
+
+Estudiante de Ingeniería en Computación en la UAM Iztapalapa (8vo trimestre), en CDMX. Estoy aprendiendo desarrollo de software construyendo proyectos pequeños y funcionales, con la meta de trabajar como desarrollador junior y seguir creciendo hacia full-stack con Java y tecnologías web. Inglés intermedio.
+
+## Proyectos
+
+### [TRUMAR — proyectoTaller](https://github.com/MauricioTrujillo1007/proyectoTaller)
+Sistema web para un taller mecánico en PHP y MySQL: registro e inicio de sesión seguros, clientes, trabajos, stock de refacciones e historial de compras y ventas. Consultas preparadas, contraseñas con `password_hash`, sesiones protegidas y conexión centralizada configurable por variables de entorno.
+
+### [Tienda falsa](https://github.com/MauricioTrujillo1007/tienda-falsa)
+Tienda de práctica con productos reales de DummyJSON. Búsqueda y filtros por categoría con `filter()`, tarjetas generadas con `map()`, ordenamiento con `sort()`, detalle de producto con `find()` y un carrito que calcula el total con `reduce()` y se guarda en `localStorage`.
+
+### [Gestor de gastos](https://github.com/MauricioTrujillo1007/gestor-de-gastos)
+Aplicación en HTML, CSS y JavaScript puro para registrar gastos, filtrarlos y ver totales, con persistencia en `localStorage`.
+
+### [Tablero del clima](https://github.com/MauricioTrujillo1007/tablero-del-clima)
+Práctica con APIs públicas usando `fetch()`, `async/await` y manejo de errores con `try/catch`.
+
+## Lo que estoy aprendiendo
+
+- **Java** — programación orientada a objetos y bases de Spring Boot
+- **PHP y MySQL** — sistemas web con bases de datos relacionales
+- **JavaScript** — manipulación del DOM, `fetch()`, métodos de arreglos y `localStorage`
+- **HTML y CSS** — páginas y componentes responsivos
+
+## Enfoque
+
+Aprendo construyendo: cada proyecto me sirve para practicar un concepto concreto, probarlo y dejarlo funcionando antes de pasar al siguiente.
