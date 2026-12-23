@@ -1,6 +1,6 @@
 # Mauricio Trujillo Martinez
 
-Estudiante de Ingeniería en Computación en la UAM Iztapalapa (8vo trimestre), en CDMX. Estoy aprendiendo desarrollo de software construyendo proyectos pequeños y funcionales, con la meta de trabajar como desarrollador junior y seguir creciendo hacia full-stack con Java y tecnologías web. Inglés intermedio.
+Estudiante de Ingeniería en Computación en la UAM Iztapalapa (8vo trimestre), en CDMX. Estoy aprendiendo desarrollo de software construyendo proyectos pequeños y funcionales, con la meta de trabajar como desarrollador junior y seguir creciendo hacia full-stack con Java y tecnologías web. Inglés intermedio. Miembro de IEEE.
 
 ## Proyectos
 
