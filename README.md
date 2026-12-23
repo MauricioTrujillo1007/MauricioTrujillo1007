@@ -19,12 +19,20 @@ Aplicación en HTML, CSS y JavaScript puro para registrar gastos, filtrarlos y v
 ### [Tablero del clima](https://github.com/MauricioTrujillo1007/tablero-del-clima) · [Demo en vivo](https://mauriciotrujillo1007.github.io/tablero-del-clima/)
 Práctica con APIs públicas usando `fetch()`, `async/await` y manejo de errores con `try/catch`.
 
+## Certificaciones y reconocimientos
+
+- **Introducción a Terminal Linux** (10 horas) — Laboratorio de Supercómputo y Visualización en Paralelo, UAM Iztapalapa, 2026
+- **Vinculación interuniversitaria y divulgación científica** — evento "Celebremos la Ingeniería 2.0", UAM Azcapotzalco, 2026
+- **Responsable local de organización** — XVI Torneo Mexicano de Robótica 2025, UAM Iztapalapa / Federación Mexicana de Robótica
+- **Google AI Essentials** — Google, a través de Coursera, 2024
+
 ## Lo que estoy aprendiendo
 
 - **Java** — programación orientada a objetos y bases de Spring Boot
 - **PHP y MySQL** — sistemas web con bases de datos relacionales
 - **JavaScript** — manipulación del DOM, `fetch()`, métodos de arreglos y `localStorage`
 - **HTML y CSS** — páginas y componentes responsivos
+- **Terminal Linux** — comandos y flujo de trabajo en consola
 
 ## Enfoque
 
